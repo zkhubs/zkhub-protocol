@@ -1,0 +1,11 @@
+{
+  "files": [],
+  "references": [
+    { "path": "./packages/core" },
+    { "path": "./packages/client" },
+    { "path": "./packages/prover-wasm" },
+    { "path": "./packages/aggregator" },
+    { "path": "./packages/cli" },
+    { "path": "./packages/examples" }
+  ]
+}

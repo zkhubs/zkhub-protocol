@@ -1,0 +1,19 @@
+{
+  "name": "@zkhub/examples",
+  "version": "0.1.0",
+  "type": "module",
+  "scripts": {
+    "build": "tsup",
+    "test": "vitest"
+  },
+  "dependencies": {
+    "@zkhub/prover-wasm": "workspace:0.1.0",
+    "@zkhub/aggregator": "workspace:0.1.0",
+    "@zkhub/client": "workspace:0.1.0"
+  },
+  "devDependencies": {
+    "tsup": "^6.7.0",
+    "typescript": "^5.5.0",
+    "vitest": "^1.5.6"
+  }
+}
